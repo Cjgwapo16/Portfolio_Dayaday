@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" fill="none">
+  <circle cx="250" cy="250" r="200" stroke="url(#paint0_linear)" stroke-width="28" stroke-dasharray="18 24"/>
+  <circle cx="250" cy="250" r="130" fill="url(#paint1_radial)" fill-opacity="0.35"/>
+  <path d="M122 165c34-58 98-94 166-94 39 0 77 12 108 34" stroke="url(#paint2_linear)" stroke-width="16" stroke-linecap="round"/>
+  <path d="M118 338c40 52 101 83 166 83 44 0 86-14 121-40" stroke="url(#paint3_linear)" stroke-width="16" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="80" y1="80" x2="420" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AB0FF"/>
+      <stop offset="1" stop-color="#E5B96C"/>
+    </linearGradient>
+    <radialGradient id="paint1_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(250 250) rotate(90) scale(130)">
+      <stop stop-color="#7AB0FF"/>
+      <stop offset="1" stop-color="#7AB0FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="paint2_linear" x1="122" y1="71" x2="396" y2="199" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E5B96C"/>
+      <stop offset="1" stop-color="#7AB0FF"/>
+    </linearGradient>
+    <linearGradient id="paint3_linear" x1="118" y1="338" x2="405" y2="397" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AB0FF"/>
+      <stop offset="1" stop-color="#E5B96C"/>
+    </linearGradient>
+  </defs>
+</svg>
